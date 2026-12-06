@@ -12,7 +12,6 @@ Built on the [FUNSD](https://guillaumejaume.github.io/FUNSD/) dataset · Graduat
 ![OCR](https://img.shields.io/badge/OCR-Tesseract-5FB4C9)
 ![Models](https://img.shields.io/badge/Models-Random%20Forest%20%7C%20LayoutLMv3-7A6CC0)
 
-<img src="assets/annotated_form.png" alt="A FUNSD form with colour-coded entity boxes and linking arrows" width="360">
 
 </div>
 
@@ -82,7 +81,6 @@ flowchart LR
 | Validation | 30 | Choosing preprocessing and OCR settings |
 | Test | 50 (official) | Final evaluation only |
 
-<p align="center"><img src="assets/annotation_gallery.png" alt="Gallery of FUNSD forms with entity boxes" width="900"></p>
 
 Only public data is used. No personal documents.
 
@@ -124,7 +122,6 @@ Resizing helps; hard binarization hurts. The best pipeline, `resize_no_lines`, i
 | otsu | 0.551 | 0.500 | 0.507 | 0.359 | 0.696 |
 | adaptive | 0.383 | 0.387 | 0.382 | 0.403 | 0.825 |
 
-<p align="center"><img src="assets/preprocessing_comparison.png" alt="Visual comparison of preprocessing pipelines on one form" width="900"></p>
 
 ### 2. OCR tuning
 
@@ -147,7 +144,6 @@ Tesseract page segmentation mode **3** was best (F1 0.879). Filtering words belo
 
 Entity-level F1 by label (ground-truth boxes): answer 87.1%, question 87.0%, header 81.9%, other 61.3%. Logos, stamps and numbers (`other`) are the weak spot, with a character error rate of 69.3%.
 
-<p align="center"><img src="assets/ocr_boxes_confidence.png" alt="Tesseract word boxes coloured by confidence" width="520"></p>
 
 ### 4. Field and pair extraction
 
@@ -235,7 +231,3 @@ Graduation project of the **Digital Egypt Pioneers Initiative (DEPI)**.
 This work uses the FUNSD dataset:
 
 > Jaume, G., Ekenel, H. K., Thiran, J.-P. (2019). *FUNSD: A Dataset for Form Understanding in Noisy Scanned Documents.*
-
-## License
-
-[Add your license here, for example MIT.] Note that the FUNSD dataset and the LayoutLMv3 weights have their own licenses; LayoutLMv3 is non-commercial.
